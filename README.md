@@ -35,9 +35,9 @@ Simulate the design to verify the serial shift operation.
 ## PROGRAM
 Program for flipflops and verify its truth table in quartus using Verilog programming.
 
-## Developed by: SANTHOSH G
+## Developed by: SARATHI M
 
-## RegisterNumber: 212225100044
+## RegisterNumber: 212225040386
 
 ```
 module siso (
